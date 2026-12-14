@@ -1,0 +1,6 @@
+{
+  "name": "Renemi — Editorial Film & Photography Studio",
+  "description": "Dark-mode editorial video and photography agency showcase featuring a 3D spiral hero, cursor-clipped camera viewfinder, interactive physics bubbles, sideways scatter gallery, and frosted-glass footer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
